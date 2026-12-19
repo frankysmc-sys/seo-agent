@@ -15,7 +15,7 @@ claude
 
 1. `/keyword-research` - keywords, filtered four ways (volume, difficulty, intent, cost per click), clustered into your build map
 2. `/build-website` - the pre-built site in `website/` wearing your name: pick a style, real words, photos, one colour
-3. `/blog-post` - one publish-ready blog post from the next keyword in the map, 30+ sources, top-3 results scanned, written with humour
+3. `/blog-post` - one publish-ready blog post from the next keyword in the map, 30+ sources, top-3 results scanned, written in a warm, light voice
 4. `/service-page` - one money page from the next service keyword, written to convert, lead form wired
 5. `/seo-optimization` - fix one page to 100: on-page, technical, images, speed, AI overviews, LLM discovery
 6. `/publish` - ship it: GitHub + Vercel (or WordPress via Novamira), robots, sitemap, Search Console
