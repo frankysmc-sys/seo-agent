@@ -175,7 +175,7 @@ Humour is the default in this repo and the rule is in CLAUDE.md. One finding bel
 So humour buys attention and likeability and costs some authority. That is a real trade, not a free win. Which is why:
 
 - **Proof blocks, prices, FAQ answers and the extractable opener stay straight.** They are carrying the credibility that the humour is spending.
-- **The prose between them goes full standup.** That is where retention is won and nothing is being lifted verbatim.
+- **The prose between them stays warm and light, with one or two jokes at most.** That is where retention is won, and a few well-placed jokes are enough.
 
 **Related [E]:** what drives sharing is physiological arousal, not positivity. Awe, anger and anxiety travel; contentment and sadness do not. A calm, pleasant, useful post is the worst-sharing profile there is.
 
